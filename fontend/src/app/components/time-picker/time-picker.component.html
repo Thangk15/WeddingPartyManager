@@ -1,0 +1,16 @@
+<mat-form-field appearance="fill">
+  <mat-label>Chọn giờ</mat-label>
+  <input
+    matInput
+    [ngxTimepicker]="picker"
+    [(ngModel)]="time"
+    readonly
+    placeholder="HH:mm" />
+
+</mat-form-field>
+
+<ngx-material-timepicker
+  #picker
+  [format]="24"
+  (timeSet)="onTimeChanged($event)">
+</ngx-material-timepicker>
